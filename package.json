@@ -1,0 +1,12 @@
+{
+  "name": "retronix-discord-bot",
+  "version": "1.0.0",
+  "description": "Green-themed RETRONIX announcement bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.19.3"
+  }
+}
